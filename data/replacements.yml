@@ -1,0 +1,46 @@
+known_replacements:
+  - tool: "ConvoZen"
+    category: "Call Analytics"
+    original_cost: 60000
+    currency: "INR"
+    replacement_cost: 3670
+    savings_pct: 94
+    tech: "Deepgram STT + Grok LLM + FastAPI + SQLite"
+    build_time_days: 14
+    source: "sarthakgoel.cv"
+
+  - tool: "Intercom"
+    category: "Customer Support Chat"
+    original_cost: 300
+    currency: "USD"
+    replacement_cost: 15
+    savings_pct: 95
+    tech: "RAG + GPT-4o-mini + Supabase"
+    build_time_days: 7
+
+  - tool: "Mixpanel"
+    category: "Product Analytics"
+    original_cost: 200
+    currency: "USD"
+    replacement_cost: 0
+    savings_pct: 100
+    tech: "PostHog self-hosted (free)"
+    build_time_days: 1
+
+  - tool: "Jasper"
+    category: "AI Content Writing"
+    original_cost: 99
+    currency: "USD"
+    replacement_cost: 5
+    savings_pct: 95
+    tech: "Claude API direct + custom prompts"
+    build_time_days: 2
+
+  - tool: "UiPath"
+    category: "RPA/Automation"
+    original_cost: 420
+    currency: "USD"
+    replacement_cost: 50
+    savings_pct: 88
+    tech: "n8n self-hosted + AI agents"
+    build_time_days: 10
