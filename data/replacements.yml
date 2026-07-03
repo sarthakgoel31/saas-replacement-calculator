@@ -1,5 +1,5 @@
 known_replacements:
-  - tool: "ConvoZen"
+  - tool: "Call Analytics SaaS"
     category: "Call Analytics"
     original_cost: 60000
     currency: "INR"

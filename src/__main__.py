@@ -2,7 +2,7 @@
 SaaS Replacement Calculator CLI.
 
 Usage:
-  python -m src --tool "ConvoZen" --cost 60000 --currency INR
+  python -m src --tool "Call Analytics SaaS" --cost 60000 --currency INR
   python -m src --tool "Intercom" --cost 300
   python -m src --tool "Notion" --cost 10 --currency USD
   python -m src --list

@@ -21,8 +21,8 @@ This tool tells you which ones.
 pip install -r requirements.txt
 export GEMINI_API_KEY=your_key_here
 
-# Check if ConvoZen is worth replacing
-python -m src --tool "ConvoZen" --cost 60000 --currency INR
+# Check if your call-analytics tool is worth replacing
+python -m src --tool "Call Analytics SaaS" --cost 60000 --currency INR
 
 # Check Intercom
 python -m src --tool "Intercom" --cost 300
@@ -37,7 +37,7 @@ python -m src --list
 ┌──────────────────────────────────────────────────┐
 │           SaaS Replacement Analysis              │
 ├──────────────────────────────────────────────────┤
-│ Tool:           ConvoZen (Call Analytics)         │
+│ Tool:           Call Analytics SaaS               │
 │ Current cost:   Rs.60,000/month                  │
 │ AI alternative: Rs.3,670/month                   │
 │ Savings:        Rs.56,330/month (94%)            │
@@ -64,7 +64,7 @@ python -m src --list
 
 | SaaS | Category | Cost | AI Alternative | Savings |
 |---|---|---|---|---|
-| ConvoZen | Call Analytics | Rs.60K/mo | Deepgram + Grok | 94% |
+| Call analytics SaaS | Call Analytics | Rs.60K/mo | Deepgram + Grok | 94% |
 | Intercom | Support Chat | $300/mo | RAG + GPT-4o-mini | 95% |
 | Mixpanel | Analytics | $200/mo | PostHog self-hosted | 100% |
 | Jasper | AI Writing | $99/mo | Claude API direct | 95% |
@@ -97,4 +97,4 @@ Know a SaaS tool that's easily replaceable? Add it to `data/replacements.yml` an
 
 ---
 
-Built by [Sarthak Goel](https://sarthakgoel.cv) -- replaced ConvoZen and saved 94%. This tool helps you find your 94%.
+Built by [Sarthak Goel](https://sarthakgoel.cv) -- replaced a Rs.60K/mo call-analytics SaaS and saved 94%. This tool helps you find your 94%.
